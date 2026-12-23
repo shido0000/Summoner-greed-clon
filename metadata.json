@@ -1,0 +1,6 @@
+{
+  "name": "Summoner's Greed — Unity 2D",
+  "description": "Clon jugable de Summoner's Greed en 2D con cuadrícula 3x3, sinergias, tótems, gacha, hechizos y mapas, acompañado del código base completo de Unity 2D C# en sus 6 fases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
